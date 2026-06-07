@@ -9,6 +9,7 @@ import { useIntegerInput } from "@/hooks/use-integer-input";
 import { ApiClientError } from "@/lib/api";
 import { submitApplication } from "@/lib/services/forms";
 import { uploadPitchDeck } from "@/lib/services/files";
+import { pingHealth } from "@/lib/services/health";
 import {
   FILE_TYPE_IDS,
   FOUNDER_INSTITUTION_TYPE_ID,
@@ -179,6 +180,10 @@ function HeroApplicationFormInner() {
   const handleOtpVerified = (message: string) => {
     setOtpSession(null);
     setSubmitSuccess(message);
+  };
+
+  const handleHealthCheckBlur = () => {
+    pingHealth();
   };
 
   useLayoutEffect(() => {
@@ -494,6 +499,7 @@ function HeroApplicationFormInner() {
                         email: undefined,
                       }));
                     }}
+                    onBlur={handleHealthCheckBlur}
                     placeholder="you@company.com"
                     className={clsx(
                       "w-full bg-black border px-5 py-4 text-sm text-zinc-200 focus:outline-none focus:border-zinc-500 transition-colors placeholder:text-zinc-700 outline-none",
@@ -577,6 +583,7 @@ function HeroApplicationFormInner() {
                         briefNote: undefined,
                       }));
                     }}
+                    onBlur={handleHealthCheckBlur}
                     placeholder="Tell us about your startup — where are you, and what are you looking for?"
                     rows={3}
                     className={clsx(
@@ -657,6 +664,7 @@ function HeroApplicationFormInner() {
                         email: undefined,
                       }));
                     }}
+                    onBlur={handleHealthCheckBlur}
                     placeholder="you@company.com"
                     className={clsx(
                       "w-full bg-black border px-5 py-4 text-sm text-zinc-200 focus:outline-none focus:border-zinc-500 transition-colors placeholder:text-zinc-700 outline-none",

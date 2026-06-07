@@ -1,3 +1,4 @@
+export { checkHealth, pingHealth } from '@/lib/services/health';
 export { submitApplication } from '@/lib/services/forms';
 export {
   resendFormSubmitOtp,

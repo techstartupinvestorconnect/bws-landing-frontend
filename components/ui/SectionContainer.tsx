@@ -13,7 +13,7 @@ const sectionContainerVariants = cva('px-6', {
     },
     spacing: {
       default: 'py-24 md:py-32',
-      hero: 'pt-32 pb-24 md:pt-48 md:pb-32',
+      hero: 'pt-32 pb-18 md:pt-44 md:pb-18',
       pageHero: 'pt-24 md:pt-32',
       none: '',
     },

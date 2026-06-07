@@ -1,9 +1,9 @@
 export const SITE = {
-  name: 'The Syndicate',
-  brandName: 'THE SYNDICATE',
+  name: 'BlackWood Syndicate',
+  brandName: 'BLACKWOOD SYNDICATE',
   tagline: 'Where Capital Finds Its Match',
   description:
-    'The Syndicate removes the noise and makes the right introduction for founders and investors.',
+    'BlackWood Syndicate removes the noise and makes the right introduction for founders and investors.',
   footerTagline:
     'Where Capital Finds Its Match. Removing the noise to engineer the right introductions.',
   copyrightYear: 2026,
