@@ -38,6 +38,10 @@ async function sendEmail(payload: {
 }) {
     const emailServiceUrl = process.env.EMAIL_SERVICE_URL;
 
+    if (!emailServiceUrl) {
+        throw new Error('EMAIL_SERVICE_URL is not configured');
+    }
+
     console.log('[submit]:[EMAIL_SERVICE] - calling');
 
     const body: Record<string, unknown> = {
